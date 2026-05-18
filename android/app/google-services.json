@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "328781570293",
+    "firebase_url": "https://testpetals-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "testpetals",
+    "storage_bucket": "testpetals.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328781570293:android:3e0672bb12c94496b825bc",
+        "android_client_info": {
+          "package_name": "com.example.task_app_petals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2hf0dpAW7IEZyxNBLv3l5eMzXRRz-OZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
